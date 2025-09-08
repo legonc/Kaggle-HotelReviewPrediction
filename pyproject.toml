@@ -1,0 +1,26 @@
+[project]
+name = "kaggle-hotelreviewprediction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "tqdm",
+    "phik",
+    "nltk",
+    "scikit-learn",
+    "lightgbm",
+    "xgboost",
+    "catboost",
+    "geopy",
+    "sentence-transformers",
+    "joblib",
+    "category-encoders",
+    "optuna",
+    "torch",
+    "pytorch-tabnet"
+]
